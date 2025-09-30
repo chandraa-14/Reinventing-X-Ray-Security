@@ -24,7 +24,7 @@ All functionality is implemented in the Jupyter Notebook:
 ## Installation
 1. Clone the repository:
 ```bash
-git clone https://github.com/NEW_USERNAME/Reinventing-X-Ray-Security.git
+git clone https://github.com/chandraa-14/Reinventing-X-Ray-Security.git
 cd Reinventing-X-Ray-Security
 
 ```
